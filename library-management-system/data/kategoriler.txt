@@ -1,0 +1,2 @@
+Roman;101
+Bilim;102

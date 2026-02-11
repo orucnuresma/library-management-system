@@ -1,0 +1,2 @@
+Suc ve Ceza;Dostoyevski;101;50.00;1866
+Sapiens;Harari;102;150.00;2011
